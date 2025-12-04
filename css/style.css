@@ -1,0 +1,74 @@
+:root{
+  --space-500: 2.5rem; /* 40px */
+  --space-300: 1.5rem; /* 24px */
+  --space-200: 1rem;   /* 16px */
+}
+.attribution { position: static; font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    flex-direction: column ;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.card {
+    border: none;
+    border-radius:15px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px  hsl(216, 15%, 48%);
+    background-color: hsl(0, 0%, 100%);
+}
+.card-body {
+    padding-bottom: var(--space-500);
+ 
+}
+.card-title {
+    font-weight: 700;
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+}
+.card-text {
+    font-weight: 400;
+    font-size: 14px;
+    color: hsl(216, 15%, 48%);
+    line-height: 1.5;
+}
+.d-flex {
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+   
+}
+footer { width: 100%; }
+img.card-style {
+    padding: var(--space-200);
+    border-radius: 25px;
+    overflow: hidden;
+    display: block;
+    box-sizing: border-box;
+    background-color: transparent;
+}
+.qr-container {
+  border-radius: 15px;
+  box-shadow: 0 10px 15px  hsl(216, 15%, 48%);
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  width: 18rem;
+  
+}
+
+/* Media Queries for Responsive Design */
+@media only screen and (max-width:800px) {
+/* Tablets */
+    
+}
+
+@media only screen and (max-width:500px) {
+/* Móviles */
+        
+}
